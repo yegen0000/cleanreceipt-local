@@ -4,8 +4,10 @@ Stop printing ugly dashboards with sidebars, cookie banners, and cut-off buttons
 
 **CleanReceipt Local** strips clutter from Stripe, AWS, GitHub, OpenAI, Vercel, Cloudflare, Shopify & PayPal billing pages **100% locally inside your browser** — generating clean reimbursement PDFs and native Excel (`.xlsx`) expense reports with zero cloud uploads.
 
-- 🌐 **Official Website & Free Offline Tools**: https://yegen0000.github.io/
-- 💎 **Lifetime Pro Bundle (\$15 One-Time, Zero Subscriptions)**: https://1349040029791.gumroad.com/l/cleanreceipt-pdf-pro
+- **1-Click Official Install**: [Install Free on Microsoft Edge Add-ons Store](https://microsoftedge.microsoft.com/addons/detail/cleanreceipt-local-clea/fnljcacdgocandicihpdbojngomggelg)
+- **Free Offline Invoice Generator**: https://yegen0000.github.io/invoice-generator.html
+- **Lifetime Pro ($15)**: [CleanReceipt PDF Pro](https://1349040029791.gumroad.com/l/cleanreceipt-pdf-pro) | **[Save 69%: All 4 LocalCraft Offline Tools ($19 Bundle)](https://1349040029791.gumroad.com/l/localcraft-all-access-bundle)**
+- 🌐 **Official Website**: https://yegen0000.github.io/
 - 📬 **Support**: `qq554088685@gmail.com`
 
 ## Features
